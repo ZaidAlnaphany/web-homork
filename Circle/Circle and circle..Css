@@ -1,0 +1,31 @@
+body {
+background: linear-gradient(135deg, #1bcb67, #4ca1af);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.color-circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: conic-gradient(
+    red, orange, yellow, green, cyan, blue, violet, red
+  );
+  margin: 50px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  animation: rotate   5s linear infinite;
+}
+
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+

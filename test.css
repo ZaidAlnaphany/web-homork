@@ -1,0 +1,109 @@
+
+
+.testt1{
+    color: blue;
+}
+.testt2{
+    color: beige;
+}
+
+div p{
+    color: rosybrown;
+}
+#testt1{
+    color: red;
+}
+
+input[value="email"]{
+    background: black;
+    color: aliceblue;
+}
+input[type="text"]{
+    background: wheat;
+    color: brown;
+   
+
+}
+input[type="submit"]{
+    background: red;
+    color:white
+
+  
+}
+#w{
+    height: 100px;
+    width: 100px;
+    background: red;
+ 
+    
+       border: 10px blue double;
+
+      margin-left: 200px;
+    margin-top: 150px;
+}
+.w{
+        height: 100px;
+    width: 100px;
+    background: red; 
+    border: 10px black solid;
+
+      margin-left: 200px;
+    margin-top: 150px;
+}
+div{
+    color: red;
+}
+h1{
+    color: blue;
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    line-height: 3px;
+  letter-spacing: 10px;
+}
+p{
+     color: blue;
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    line-height: 100px;
+    letter-spacing: 10px;
+}
+h3{
+     text-align: center;
+     direction: rtl;
+}
+ 
+#r{
+    width: 250px;
+    height: 250px;
+    border: 10px black solid;
+
+    background: red;
+    background-image: url("br/4.jpg");
+    background-size: cover;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+#r{
+  border: 5px red solid;  
+    
+}
+
+.eee{
+    border: 5px red solid;
+    padding: 10px;
+      margin-left: 100px;
+    margin-top: 100px;
+}
+a{
+    text-decoration:underline;
+    color: purple;
+   margin-left: 100px;
+    margin-top: 100px;
+}
+a:hover{
+    color: red;
+    font-size: 20px;
+}
